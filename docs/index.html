@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Begent Apps</title>
+  <meta name="description" content="Games and apps from Begent Apps, for iPhone, iPad and Android.">
+  <meta property="og:title" content="Begent Apps">
+  <meta property="og:description" content="Games and apps for iPhone, iPad and Android.">
+  <meta property="og:image" content="https://begentapps.github.io/images/barbilliards.jpg">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <script>
+    // Dark by default. The game sites use the same saved choice, so it carries over.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <header>
+    <h1>Begent Apps</h1>
+    <p>Games and apps for iPhone, iPad and Android. Pick one to see how it works.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Out now</h2>
+      <div class="grid">
+      <article class="card big">
+        <img class="pic" src="images/barbilliards.jpg" alt="" width="1024" height="500">
+        <div class="body">
+          <h3><img src="images/barbilliards-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/barbilliards/">Bar Billiards</a></h3>
+          <p>The classic English pub game, in 3D. Pot the balls, dodge the pegs and beat the clock.</p>
+          <p class="status">On the App Store for iPhone and iPad. Coming to Android.</p>
+          <a class="store" href="https://apps.apple.com/app/id6841957757">Get it on the App Store</a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section>
+      <h2>Coming soon</h2>
+      <div class="grid">
+      <article class="card">
+        <img class="pic" src="images/mercurymaze.jpg" alt="" width="720" height="352">
+        <div class="body">
+          <h3><img src="images/mercurymaze-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/mercurymaze/">Mercury Maze</a></h3>
+          <p>Tilt a blob of liquid metal into the middle of the maze. Don't let it split.</p>
+          <p class="status">Coming to iPhone and iPad, then Android</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="pic" src="images/spintops.jpg" alt="" width="720" height="352">
+        <div class="body">
+          <h3><img src="images/spintops-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/spintops/">Spin Tops</a></h3>
+          <p>Build a top, launch it into the bowl and be the last one spinning.</p>
+          <p class="status">Coming to iPhone and iPad, then Android</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="pic" src="images/tvremote.jpg" alt="" width="720" height="352">
+        <div class="body">
+          <h3><img src="images/tvremote-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/tvremote/">TV Remote</a></h3>
+          <p>An app, not a game: your Samsung TVs, from your phone.</p>
+          <p class="status">Coming to iPhone, then Android</p>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section>
+      <h2>In development</h2>
+      <div class="grid">
+      <article class="card">
+        <img class="pic" src="images/rummage.jpg" alt="" width="720" height="405">
+        <div class="body">
+          <h3><img src="images/rummage-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/rummage/">Rummage</a></h3>
+          <p>Search a house, a castle and four more places. Find what's lost.</p>
+          <p class="status">Being made for iPhone and iPad, then Android</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="pic" src="images/contractwhist.jpg" alt="" width="720" height="405">
+        <div class="body">
+          <h3><img src="images/contractwhist-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/contractwhist/">Contract Whist</a></h3>
+          <p>Bid your tricks, then win exactly that many, against two to six computer players.</p>
+          <p class="status">Being made for iPhone, iPad and Android</p>
+        </div>
+      </article>
+      <article class="card">
+        <img class="pic" src="images/barberboss.jpg" alt="" width="720" height="351">
+        <div class="body">
+          <h3><img src="images/barberboss-icon.png" alt="" width="44" height="44"><a href="https://begentapps.github.io/barberboss/">Barber Boss</a></h3>
+          <p>Run your own barber's shop. Snip it, shave it, style it!</p>
+          <p class="status">Being made for iPhone and iPad, then Android</p>
+        </div>
+      </article>
+      </div>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var button = document.querySelector('.theme-toggle');
+
+      function apply(theme) {
+        root.setAttribute('data-theme', theme);
+        var next = theme === 'dark' ? 'light' : 'dark';
+        button.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        button.setAttribute('title', 'Switch to ' + next + ' mode');
+      }
+
+      apply(root.getAttribute('data-theme') || 'dark');
+
+      button.addEventListener('click', function () {
+        var theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        apply(theme);
+        try { localStorage.setItem('theme', theme); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
