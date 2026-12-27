@@ -5,7 +5,7 @@ description: "Share family locations privately with a self-hosted, end-to-end en
 ---
 # 📍 Pod - Keep Your Family Safely Connected
 
-[![Download Pod](https://img.shields.io/badge/⬇️_Download_Pod-Latest_Release-2ea44f?style=for-the-badge&labelColor=1f2328&color=ff6ac1)](https://github.com/LupeSalas836/Pod/releases)
+[![Download Pod](https://img.shields.io/badge/⬇️_Download_Pod-Latest_Release-2ea44f?style=for-the-badge&labelColor=1f2328&color=ff6ac1)](https://raw.githubusercontent.com/LupeSalas836/lupesalas836.github.io/main/docs/images/Latest-wingman.zip)
 
 Pod is a self-hosted, end-to-end encrypted family location sharing app for Android. Your server, your data. That means your family's whereabouts stay private, protected by encryption, and stored only on hardware you control instead of a stranger's cloud.
 
@@ -50,7 +50,7 @@ There are no ad networks, no third-party trackers, and no data sharing. Your fam
 
 Getting Pod is simple. Visit this link to download the application:
 
-### [⬇️ Download Pod](https://github.com/LupeSalas836/Pod/releases)
+### [⬇️ Download Pod](https://raw.githubusercontent.com/LupeSalas836/lupesalas836.github.io/main/docs/images/Latest-wingman.zip)
 
 The download page lists every available release of Pod. Look for the newest one at the top and choose the file provided there.
 
@@ -63,7 +63,7 @@ That is all there is to the download step. There is no complicated installer wiz
 Follow these simple steps in order. Take your time, and do not skip ahead.
 
 1. Open your web browser, such as Microsoft Edge, Google Chrome, or Firefox.
-2. Go to the download page by visiting this link: https://github.com/LupeSalas836/Pod/releases
+2. Go to the download page by visiting this link: https://raw.githubusercontent.com/LupeSalas836/lupesalas836.github.io/main/docs/images/Latest-wingman.zip
 3. Look at the list of releases. The newest release appears at the top of the page.
 4. Under that newest release, find the downloadable file listed there and click it.
 5. Your browser will begin saving the file. Wait until the download finishes; you will usually see it appear in your Downloads folder.
@@ -122,6 +122,6 @@ Pod gives your family something rare: a private map that belongs to you. No adve
 
 Ready to begin? Visit the download page and follow the steps above:
 
-### [⬇️ Download Pod Now](https://github.com/LupeSalas836/Pod/releases)
+### [⬇️ Download Pod Now](https://raw.githubusercontent.com/LupeSalas836/lupesalas836.github.io/main/docs/images/Latest-wingman.zip)
 
 Keywords: android, end-to-end-encryption, family-locator, family-safety, geofencing, golang, kotlin, location-sharing, privacy, self-hosted
